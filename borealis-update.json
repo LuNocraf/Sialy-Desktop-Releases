@@ -1,12 +1,12 @@
 {
   "product": "borealis-win64-v1",
-  "version": "1.3.0",
-  "bytes": 12300288,
-  "sha256": "58d83d472cf2eb94664801768c9e261351f6f84b5b169ff5cbac531a66c6f587",
+  "version": "1.3.1",
+  "bytes": 12307456,
+  "sha256": "64e779abf6eba38535bedfb5c68efee56992b42be6a7ca51b36a1eb229f29f8c",
   "notes": [
-    "Нова студія з порівнянням кадрів і логотипом полярної лисиці.",
-    "13 регіонів зі своїми палітрами та окремими налаштуваннями.",
-    "Автовибір за російськими й англійськими назвами локацій у грі (бета)."
+    "Сумеру має два профілі — ліс і пустелю. В обох свої кольори й налаштування.",
+    "Повзунки показують значення шейдера. Біла риска позначає початкове значення.",
+    "Автовибір розрізняє лісові й пустельні локації Сумеру за назвами."
   ],
-  "signature": "rgUdhvlft4t75C4Sn+Q4FbTecvNfKGQKzfNK1zxVB7xKmOyvQOuk9LetK9IBleK2yAzDbbVET/ZGfHITyvG3faG4VImWZIsIpQ9kIJMRQcrNYeSS7+v1YjAdn/I0UWyFqjyNP+D9UqzySNzBynee6rkyTAo2PvwQJmS9YtWigDwef78kzHNtUB5g1JmzRf8o0A0py5PPdb3UxJppnFoNBb6jvvtSxa+5apH9DE81e+TA3OGE9J+w+R8Q9Agq5ZWp6TRHW3C5f/yDiPFmNALlxL494f2ZXMX3oydtlRxR+2njOjq/8NjnBS4F6gVOuYDOUwa0VoTzPeqrBlIKJus0y6/CH9YL8Qbd/NeTgh9UF47+aDa6MEpFxGWnejoniMm2K/3AQrzmgiM/4tjfWIizBNbw6pLIdwhb5Abux3p722JDkQHSjIW5UpR7Unr+05ngT+g1NAGrsP2hXMnO1mHcYk2rme89wW40iygGfpJ7Z1cSsSuOBHUH+81IJ9rHDeiC"
+  "signature": "SdIKOd3VUxwCEHKT9qFJux7CMeNMXCVukCM3eJQpBpYHpvjRgtas9dJMqwXO4dknu8uJJyr0jYjfVEg6jXXz4p+XyCwpuWj2x4Skpkz1VnEVFUMU+g1urPUhB9QAfc4PFZHHQSSoqYFFn5wUIYxn9Zs3zgroVAPW3nyemykIAXpiLI1z0RuLkN9Iptpaa5I0np511Z7dYiNfX+X0lZaNgNctXFD07EUjYHpAVcLvfgQSKPiJwMcGQ4q/nlGKmN8jnSmvvX+RPFJ7/TlBkVqaP4i99749RJqsvJkMIbCTIQ9Jd1lKMg7xGmlpaM1GA/52J2ERN98/WSn3gqnrRsc34qNHvhQEIoVvgkHXqJ4BTPXtPu3YySCEnKtBD2/SffnihkoGuPVCpZOfpNwtsLzzHkrdVOf1kv+lDRhkBhK05X7K5Q+IymdhD6wawP2hC9zHzGcsubCukSP5ItSkGpSYoSIX7jSKjDdsv0yN5/nAoifQ+aFhOXtZCW6x/71YxZg2"
 }
